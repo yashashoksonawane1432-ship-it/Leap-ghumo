@@ -1,0 +1,6 @@
+{
+  "name": "Ghumo Capstone Dossier",
+  "description": "Submission-ready Lenovo LEAP AI Capstone Project Assignment document for Ghumo with editable student placeholders, screenshot proof slots, DOCX export, and A4 print-to-PDF formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
